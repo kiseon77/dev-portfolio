@@ -30,7 +30,7 @@ export const PROJECTS: Project[] = [
   {
     id: "project-5",
     title: "술케줄",
-    description: "면세 한도 맞춤 위스키 구매 플래너 · SWYP 6주 팀 프로젝트",
+    description: "면세 한도 맞춤 위스키 구매 플래너 · 사이드 프로젝트 동아리 SWYP 6주 팀 프로젝트",
     period: "2026.08 ~ 2026.10",
     tags: ["Next.js 16", "인증", "기획 공백 대응"],
     href: "https://github.com/swyp-web15-3team/front",
