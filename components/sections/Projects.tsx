@@ -18,6 +18,7 @@ const PROJECT_CONTENT: Record<
   "project-3": () => import(`@/content/projects/project-3.mdx`),
   "project-4": () => import(`@/content/projects/project-4.mdx`),
   "project-5": () => import(`@/content/projects/project-5.mdx`),
+  "project-6": () => import(`@/content/projects/project-6.mdx`),
 };
 
 function ProjectModalContent({ projectId }: { projectId: string }) {
@@ -135,7 +136,7 @@ export default function Projects() {
                       fill
                       sizes="(min-width: 640px) 50vw, 100vw"
                       className="object-cover"
-                      loading={project.id === "project-1" ? "eager" : "lazy"}
+                      loading={project.id === "project-6" ? "eager" : "lazy"}
                     />
                   )}
                   <span className="absolute bottom-4 left-4 flex h-9 items-center overflow-hidden rounded-full bg-white/90 text-black shadow-md backdrop-blur-sm">

@@ -1,4 +1,4 @@
-export const PROJECT_CATEGORIES = ["Atomrigs Lab", "사이드"] as const;
+export const PROJECT_CATEGORIES = ["Atomrigs Lab", "멋쟁이사자처럼", "사이드"] as const;
 export type ProjectCategory = (typeof PROJECT_CATEGORIES)[number];
 
 export interface Project {
@@ -16,6 +16,17 @@ export interface Project {
 }
 
 export const PROJECTS: Project[] = [
+  {
+    id: "project-6",
+    title: "가리미",
+    description: "금융 문서 개인정보 탐지·가명처리 RAG · AI 파이프라인부터 웹 서비스까지",
+    period: "2026.11 ~ 진행중",
+    tags: ["PII 탐지", "FastAPI", "RAG"],
+    href: "https://github.com/Likelion-AINLP6-2team/garimi-AI",
+    className: "bg-[#F5B82E]",
+    category: "멋쟁이사자처럼",
+    thumbnail: "/projects/garimi_thumnail.jpg",
+  },
   {
     id: "project-1",
     title: "유니사이즈",
